@@ -22,7 +22,7 @@ async function startServer() {
     console.log('[Contact Submission]', { name, email, inquiryType, message });
     return res.status(200).json({
       success: true,
-      message: `Thank you, ${name}! Your inquiry regarding "${inquiryType || 'General'}" has been delivered to Divine Depotex at divinefavourokezue@gmail.com.`,
+      message: `Thank you, ${name}! Your inquiry regarding "${inquiryType || 'General'}" has been delivered to Divine Favour at divinefavourokezue@gmail.com.`,
     });
   });
 
@@ -37,7 +37,7 @@ async function startServer() {
         return res.json({
           success: true,
           mode,
-          output: `[VORTEX STUDIO AI Sandbox]\n\nArchitecting solution for: "${prompt}"\n\n1. High-Performance Modular Architecture:\n   - Frontend: React + Three.js WebGL canvas\n   - Backend: Node.js Express microservices\n\n2. Key Optimization Strategies:\n   - White & Tech Blue UI theme design\n   - Render-on-demand loops with 60fps frame pacing\n\n(D.VORTEXX — Built by Divine)`,
+          output: `[VORTEX STUDIO AI Sandbox]\n\nArchitecting solution for: "${prompt}"\n\n1. High-Performance Modular Architecture:\n   - Frontend: React + Three.js WebGL canvas\n   - Backend: Node.js Express microservices\n\n2. Key Optimization Strategies:\n   - White & Tech Blue UI theme design\n   - Render-on-demand loops with 60fps frame pacing\n\n(D.VORTEXX — Built by Divine Favour)`,
         });
       }
 
