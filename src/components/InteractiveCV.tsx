@@ -308,7 +308,8 @@ export const InteractiveCV: React.FC<InteractiveCVProps> = ({ isOpenModal, onClo
         doc.setFont('times', 'bolditalic');
         doc.setFontSize(7.4);
         doc.setTextColor(225, 29, 72);
-        const subLines = doc.splitTextToSize(proj.subtitle, infoW);
+        const subText = proj.year ? `${proj.year} · ${proj.subtitle}` : proj.subtitle;
+        const subLines = doc.splitTextToSize(subText, infoW);
         doc.text(subLines.slice(0, 2), infoX, cy + 10.5);
 
         if (proj.link) {
@@ -624,7 +625,9 @@ export const InteractiveCV: React.FC<InteractiveCVProps> = ({ isOpenModal, onClo
                           </a>
                         )}
                       </div>
-                      <div className="text-[10px] font-mono text-red-600 font-semibold">{project.subtitle}</div>
+                      <div className="text-[10px] font-mono text-red-600 font-semibold">
+                        {project.year ? `${project.year} · ${project.subtitle}` : project.subtitle}
+                      </div>
                       <p className="text-[11px] text-slate-600 line-clamp-2 mt-1 leading-relaxed">{project.overview}</p>
                     </div>
                     <div className="flex flex-wrap gap-1 pt-1.5">

@@ -5,6 +5,7 @@ import dimsPreview from '../assets/images/dims_gadgets_preview_1795797546760.jpg
 import wagaShopPreview from '../assets/images/waga_shop_real_preview_1795797918381.jpg';
 import yamTvPreview from '../assets/images/yam_tv_real_preview_1795797919282.jpg';
 import twoiServicePreview from '../assets/images/twoiservice_real_preview_1795797918876.jpg';
+import vinneemPreview from '../assets/images/vinneem_real_preview_1795867148006.jpg';
 
 export const FOUNDER_INFO = {
   fullName: 'Divine Favour Ugochukwu Okezue',
@@ -27,7 +28,7 @@ export const FOUNDER_INFO = {
     'SaaS & Mobile Solutions Engineer',
   ],
   summary:
-    'Founder of D.VORTEXX and Full-Stack Software Engineer with 3+ years of hands-on experience designing, engineering, and deploying production web platforms, Progressive Web Apps (PWAs), 3D interactive storefronts, and client digital solutions across West Africa. Proven track record shipping 6+ live web applications—spanning multi-city WhatsApp marketplaces, bilingual FR/EN corporate & news portals, luxury 3D WebGL e-commerce, and IT hardware & repair platforms—powered by React, TypeScript, Node.js, Firebase/Firestore, and Gemini AI.',
+    'Founder of D.VORTEXX and Full-Stack Software Engineer who began building software in 2022, bringing 4+ years of hands-on experience designing, engineering, and deploying production web platforms, Progressive Web Apps (PWAs), multi-role SaaS architectures, 3D interactive storefronts, and client digital solutions across West Africa. Proven track record shipping 7+ live web & SaaS applications—spanning hierarchical property management & rent ledgers (VinNeem), multi-city WhatsApp marketplaces, bilingual FR/EN corporate & news portals, luxury 3D WebGL e-commerce, and IT hardware platforms—powered by React, TypeScript, Node.js, Firebase/Firestore, and Gemini AI.',
   philosophy:
     'Software engineering is not just about writing code—it is about creating clean, accessible, resilient tools that solve real human and business challenges with precision and elegance.',
   futureGoals: [
@@ -45,6 +46,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'web',
     status: 'Live',
     featured: true,
+    year: '2024–Present',
     link: 'https://wagashop.onrender.com',
     image: wagaShopPreview,
     overview:
@@ -76,6 +78,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'client',
     status: 'Client Project',
     featured: true,
+    year: '2023–2024',
     link: 'https://yamtv-render.onrender.com',
     image: yamTvPreview,
     overview:
@@ -107,6 +110,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'web',
     status: 'Live',
     featured: true,
+    year: '2024–2025',
     link: 'https://twoiservice.onrender.com',
     image: twoiServicePreview,
     overview:
@@ -138,6 +142,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'client',
     status: 'Client Project',
     featured: true,
+    year: '2025',
     link: 'https://aisca-burkina.onrender.com',
     image: aiscaPreview,
     overview:
@@ -169,6 +174,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'web',
     status: 'Client Project',
     featured: true,
+    year: '2026',
     link: 'https://chytess.onrender.com',
     image: chytessPreview,
     overview:
@@ -200,6 +206,7 @@ export const PROJECTS_DATA: Project[] = [
     category: 'client',
     status: 'Client Project',
     featured: true,
+    year: '2025–2026',
     link: 'https://dimsgadget.onrender.com',
     image: dimsPreview,
     overview:
@@ -224,6 +231,47 @@ export const PROJECTS_DATA: Project[] = [
     ],
     platforms: ['Web', 'Tablet', 'Mobile'],
   },
+  {
+    id: 'vinneem',
+    title: 'VINNEEM',
+    subtitle: 'Hierarchical Property Management & Commerce SaaS',
+    category: 'saas',
+    status: 'Live',
+    featured: true,
+    year: '2026',
+    link: 'https://vinneem.onrender.com',
+    image: vinneemPreview,
+    overview:
+      'VINNEEM (Systèmes VinNeem Immobiliers S.A.) is a full-stack hierarchical property management and commerce SaaS platform featuring Super Admin listing caps, Sub-Admin & Agent tenant provisioning, real-time FCFA rent & ONEA caution ledgers, and an integrated property & video marketplace.',
+    problem:
+      'Real estate agencies, landlords (bailleurs), and property managers in Burkina Faso struggled with fragmented rent tracking, opaque utility cautions (ONEA), unverified agent listings, and disconnected maintenance requests.',
+    solution:
+      'Architected a multi-role FR/EN SaaS platform backed by Firebase Auth, Cloud Firestore with offline localCache fallback, SubtleCrypto SHA-256 salted security, jsPDF ledger reporting (RPC Général & par Propriétaire), and Orange Money / WhatsApp workflows.',
+    features: [
+      'Hierarchical RBAC across Super Admin, Sub-Admin, Landlord (Bailleur), Agent, and Tenant (Locataire) portals',
+      'Admin listing caps, agent tenant provisioning, and escrow/séquestre-inspired audit trail logging',
+      'Real-time FCFA rent & ONEA caution ledgers with instant jsPDF financial reports (RPC Général & par Propriétaire)',
+      'Property & 10-second video promo marketplace backed by IndexedDB chunked video caching and Cloudinary/media uploads',
+      'Maintenance ticketing workflow (Plumbing, Electrical, HVAC Climate, Smart Security) with Orange Money & WhatsApp support',
+    ],
+    techStack: [
+      'React',
+      'TypeScript',
+      'Firebase Auth & Firestore',
+      'jsPDF Ledger Reports',
+      'IndexedDB & LocalCache',
+      'SubtleCrypto SHA-256 & RBAC',
+      'Tailwind CSS',
+      'Orange Money & WhatsApp',
+    ],
+    contributions: [
+      'Architected the end-to-end hierarchical multi-role property management SaaS and commerce marketplace.',
+      'Implemented real-time FCFA rent & ONEA caution ledgers with automated jsPDF RPC reporting.',
+      'Built SubtleCrypto SHA-256 salted credential hashing, audit logs, and resilient Firestore offline caching.',
+      'Engineered IndexedDB chunked video promo storage, maintenance ticketing, and bilingual FR/EN UX deployed on Render.',
+    ],
+    platforms: ['Web', 'SaaS Portal', 'Mobile Browser'],
+  },
 ];
 
 export const SKILLS_CATEGORIES: SkillCategory[] = [
@@ -246,11 +294,11 @@ export const SKILLS_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: 'Node.js & Express.js', level: 'Intermediate / Advanced' },
       { name: 'Firebase Auth, Google OAuth & Firestore', level: 'Advanced' },
-      { name: 'IndexedDB & LocalStorage Persistence', level: 'Advanced' },
-      { name: 'JWT Auth & Admin Portal Security', level: 'Intermediate / Advanced' },
-      { name: 'REST API & Webhook Integrations', level: 'Advanced' },
-      { name: 'WhatsApp Commerce & Checkout Workflows', level: 'Advanced' },
-      { name: 'Media Upload & Asset Pipelines', level: 'Advanced' },
+      { name: 'IndexedDB, LocalCache & LocalStorage', level: 'Advanced' },
+      { name: 'RBAC, JWT & SubtleCrypto SHA-256 Security', level: 'Intermediate / Advanced' },
+      { name: 'REST API & Audit Log Architectures', level: 'Advanced' },
+      { name: 'WhatsApp & Orange Money Workflows', level: 'Advanced' },
+      { name: 'Media Upload & Video Chunk Pipelines', level: 'Advanced' },
       { name: 'Cloud Deployment (Render & CI/CD)', level: 'Advanced' },
       { name: 'Git & GitHub Version Control', level: 'Advanced' },
     ],
@@ -260,9 +308,9 @@ export const SKILLS_CATEGORIES: SkillCategory[] = [
     skills: [
       { name: 'Gemini AI SDK & Prompt Engineering', level: 'Intermediate / Advanced' },
       { name: 'E-Commerce Carts & Multi-Currency (FCFA / ₦)', level: 'Advanced' },
-      { name: 'Editorial CMS & Newsroom Platforms', level: 'Advanced' },
+      { name: 'Real Estate SaaS, CMS & Rent Ledgers', level: 'Advanced' },
       { name: 'SEO, Open Graph & Social Meta Cards', level: 'Advanced' },
-      { name: 'PDF Generation (jsPDF) & Canvas Compression', level: 'Advanced' },
+      { name: 'PDF Reports (jsPDF) & Canvas Compression', level: 'Advanced' },
       { name: 'SaaS Application Development', level: 'Professional Focus' },
       { name: 'Android & Mobile-First Web Engineering', level: 'Professional Focus' },
       { name: 'IT Hardware, Networks & Fault Diagnostics', level: 'Advanced' },
@@ -273,31 +321,87 @@ export const SKILLS_CATEGORIES: SkillCategory[] = [
 
 export const ACHIEVEMENTS_DATA: string[] = [
   'Founded D.VORTEXX and architected a flagship 3D interactive portfolio powered by React, TypeScript, Three.js, Framer Motion, Express.js, jsPDF compression, and Gemini AI.',
-  'Shipped 6+ live production platforms across Burkina Faso and Nigeria—serving digital commerce, real estate, journalism, luxury fashion, and IT services.',
+  'Shipped 7+ live production web & SaaS platforms across Burkina Faso and Nigeria—serving hierarchical real estate & rent ledgers (VinNeem), commerce, news media, fashion, and IT services.',
+  'Engineered VinNeem—a hierarchical multi-role property management & commerce SaaS featuring Super Admin listing caps, agent tenant provisioning, FCFA/ONEA rent ledgers, jsPDF RPC reports, and SubtleCrypto SHA-256 security.',
   'Built WAGA SHOP and 2I SERVICE as installable Progressive Web Apps (PWAs) using Service Workers, Vite PWA, IndexedDB/LocalStorage caching, Firebase/Firestore, and Google OAuth.',
-  'Pioneered frictionless multi-currency (FCFA & ₦) shopping carts and automated WhatsApp checkout flows across WAGA SHOP, 2I SERVICE, AISCA BURKINA SARL, CHYTESS COLLECTION, and DIMS GADGETS.',
-  'Engineered bilingual French & English (FR/EN) interfaces, Dark/Light theming systems, SEO/Open Graph metadata, and Admin CMS portals with media upload workflows.',
-  'Delivered interactive 3D WebGL and motion-choreographed experiences (D.VORTEXX 3D emblem, CHYTESS COLLECTION scroll-reactive Lookbook Theatre, and Framer Motion UI transitions).',
+  'Pioneered frictionless multi-currency (FCFA & ₦) shopping carts, Orange Money flows, and automated WhatsApp checkouts across VinNeem, WAGA SHOP, 2I SERVICE, AISCA BURKINA SARL, CHYTESS, and DIMS GADGETS.',
+  'Engineered bilingual French & English (FR/EN) interfaces, Dark/Light theming systems, SEO/Open Graph metadata, Admin CMS portals, and interactive 3D WebGL experiences.',
 ];
 
 export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
   {
     role: 'Founder & Full-Stack Software Engineer',
     company: 'D.VORTEXX',
-    period: '2026–Present',
-    tag: 'Founder-Led Tech Studio',
+    period: '2022–Present',
+    tag: 'Founder-Led Tech Studio · Full-Stack Web, SaaS & 3D',
     responsibilities: [
-      'Founded D.VORTEXX and delivered 6+ live production web applications and client platforms across e-commerce, media, real estate, luxury fashion, and IT.',
+      'Began software engineering in 2022 and established D.VORTEXX, delivering 7+ live production web & SaaS platforms across property management, e-commerce, media, real estate, luxury fashion, and IT.',
       'Architected full-stack React, TypeScript, Node.js, and Firebase/Firestore applications with responsive Tailwind CSS interfaces.',
       'Built custom 3D WebGL experiences with Three.js and integrated Gemini AI capabilities for interactive web tools.',
       'Managed end-to-end cloud deployments on Render, performance tuning, technical support, and client onboarding.',
     ],
   },
   {
-    role: 'Lead Developer',
+    role: 'Lead Full-Stack SaaS Engineer',
+    company: 'VINNEEM',
+    period: '2026',
+    tag: 'Specialization: Multi-Role Real Estate SaaS & Rent Ledgers',
+    projectLink: 'https://vinneem.onrender.com',
+    responsibilities: [
+      'Architected a hierarchical multi-role property management SaaS serving Super Admins, Sub-Admins, Landlords, Agents, and Tenants in Burkina Faso.',
+      'Engineered real-time FCFA rent & ONEA caution ledgers, jsPDF RPC financial reports, maintenance ticketing, and a video promo marketplace.',
+      'Implemented Firebase Auth/Firestore with resilient localCache fallback, IndexedDB video chunking, and SubtleCrypto SHA-256 security audit logging.',
+    ],
+  },
+  {
+    role: 'Full-Stack & 3D Web Developer',
+    company: 'CHYTESS COLLECTION',
+    period: '2026',
+    tag: 'Specialization: 3D WebGL Luxury Fashion E-Commerce',
+    projectLink: 'https://chytess.onrender.com',
+    responsibilities: [
+      'Engineered an editorial luxury fashion storefront with Three.js 3D WebGL hero visuals and scroll-controlled lookbook theatre.',
+      'Built curated product catalog filtering, variant selection, shopping bag drawer, and WhatsApp Boutique Concierge integration.',
+    ],
+  },
+  {
+    role: 'Lead Frontend & E-Commerce Developer',
+    company: 'DIMS GADGETS',
+    period: '2025–2026',
+    tag: 'Specialization: Consumer Electronics Retail Storefront',
+    projectLink: 'https://dimsgadget.onrender.com',
+    responsibilities: [
+      'Built an electronics retail storefront in Naira (₦) for smartphones, laptops, smartwatches, speakers, and accessories.',
+      'Implemented interactive shopping cart, variant selection, search, and automated WhatsApp order checkout.',
+    ],
+  },
+  {
+    role: 'Full-Stack Web Developer',
+    company: 'AISCA BURKINA SARL',
+    period: '2025',
+    tag: 'Specialization: Bilingual FR/EN Real Estate Portal',
+    projectLink: 'https://aisca-burkina.onrender.com',
+    responsibilities: [
+      'Built a bilingual (FR/EN) real estate and property management web platform for Burkina Faso.',
+      'Implemented six detailed property service portals, a landlords mandate section, and direct WhatsApp advisor flows.',
+    ],
+  },
+  {
+    role: 'Full-Stack PWA & IT Solutions Developer',
+    company: '2I SERVICE',
+    period: '2024–2025',
+    tag: 'Specialization: IT Hardware Commerce & Diagnostics PWA',
+    projectLink: 'https://twoiservice.onrender.com',
+    responsibilities: [
+      'Built a bilingual (FR/EN) PWA for IT hardware sales (PCs, smartphones, networking) in FCFA alongside repair & network installation services.',
+      'Integrated Firebase Auth (Google Sign-In), wishlists, breakdown reporting ("Signaler une panne"), and WhatsApp ordering.',
+    ],
+  },
+  {
+    role: 'Lead Full-Stack PWA Architect',
     company: 'WAGA SHOP',
-    period: '2026–Present',
-    tag: 'PWA Digital Marketplace',
+    period: '2024–Present',
+    tag: 'Specialization: Multi-City WhatsApp Marketplace PWA',
     projectLink: 'https://wagashop.onrender.com',
     responsibilities: [
       'Architected a bilingual (FR/EN) PWA marketplace connecting buyers and sellers across 15 Burkinabè cities via 1-click WhatsApp commerce.',
@@ -306,10 +410,10 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     ],
   },
   {
-    role: 'Web Developer',
+    role: 'Web & Editorial CMS Developer',
     company: 'YAM TV',
-    period: 'Client Project',
-    tag: 'Bilingual Digital News Platform',
+    period: '2023–2024',
+    tag: 'Specialization: Bilingual FR/EN Digital News Portal',
     projectLink: 'https://yamtv-render.onrender.com',
     responsibilities: [
       'Developed an independent bilingual (FR/EN) digital news and media publishing portal for Ouagadougou.',
@@ -318,54 +422,20 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     ],
   },
   {
-    role: 'Full-Stack Web Developer',
-    company: '2I SERVICE',
-    period: 'Web Project',
-    tag: 'IT Hardware Store & Repair PWA',
-    projectLink: 'https://twoiservice.onrender.com',
+    role: 'Junior Web Developer & IT Support Specialist',
+    company: 'Freelance & Early Engineering',
+    period: '2022–2023',
+    tag: 'Specialization: Core Web Foundations & IT Diagnostics',
     responsibilities: [
-      'Built a bilingual (FR/EN) PWA for IT hardware sales (PCs, smartphones, networking) in FCFA alongside repair & network installation services.',
-      'Integrated Firebase Auth (Google Sign-In), wishlists, breakdown reporting ("Signaler une panne"), and WhatsApp ordering.',
-    ],
-  },
-  {
-    role: 'Full-Stack Web Developer',
-    company: 'AISCA BURKINA SARL',
-    period: 'Client Project',
-    tag: 'Real Estate & Services Platform',
-    projectLink: 'https://aisca-burkina.onrender.com',
-    responsibilities: [
-      'Built a bilingual (FR/EN) real estate and property management web platform for Burkina Faso.',
-      'Implemented six detailed property service portals, a landlords mandate section, and direct WhatsApp advisor flows.',
-    ],
-  },
-  {
-    role: 'Full-Stack & 3D Web Developer',
-    company: 'CHYTESS COLLECTION',
-    period: 'Client Project',
-    tag: 'Luxury Fashion & 3D E-Commerce',
-    projectLink: 'https://chytess.onrender.com',
-    responsibilities: [
-      'Engineered an editorial luxury fashion storefront with Three.js 3D WebGL hero visuals and scroll-controlled lookbook theatre.',
-      'Built curated product catalog filtering, variant selection, shopping bag drawer, and WhatsApp Boutique Concierge integration.',
-    ],
-  },
-  {
-    role: 'Full-Stack Web Developer',
-    company: 'DIMS GADGETS',
-    period: 'Client Project',
-    tag: 'Electronics E-Commerce Storefront',
-    projectLink: 'https://dimsgadget.onrender.com',
-    responsibilities: [
-      'Built an electronics retail storefront in Naira (₦) for smartphones, laptops, smartwatches, speakers, and accessories.',
-      'Implemented interactive shopping cart, variant selection, search, and automated WhatsApp order checkout.',
+      'Started software development in 2022, mastering HTML5, CSS3, JavaScript (ES6+), Git, and responsive UI engineering through hands-on builds.',
+      'Provided IT hardware diagnostics, OS/network troubleshooting, and foundational web maintenance for local clients in Ouagadougou.',
     ],
   },
 ];
 
 export const EDUCATION_DATA = {
   title: 'Self-Taught Full-Stack Software Engineer',
-  period: '2023–Present',
+  period: '2022–Present',
   approach:
     'Intensive project-based software engineering education focused on official documentation, full-stack architecture, cloud deployments, PWAs, 3D WebGL, and real-world client product delivery.',
   studyTopics: [

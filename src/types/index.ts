@@ -5,6 +5,7 @@ export interface Project {
   category: 'web' | 'saas' | 'android' | 'ai' | 'client' | 'mockup';
   status: 'Released' | 'Live' | 'Client Project' | 'Mock-up' | 'In Development';
   featured?: boolean;
+  year?: string;
   link?: string;
   repoLink?: string;
   image: string;

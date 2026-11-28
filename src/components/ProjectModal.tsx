@@ -110,9 +110,17 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 {/* Right 4 Cols */}
                 <div className="md:col-span-4 space-y-6">
                   <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-4">
-                    <div>
-                      <span className="text-[11px] font-mono text-slate-500 uppercase font-bold block">Status</span>
-                      <span className="text-xs font-bold text-red-600 font-mono">{project.status}</span>
+                    <div className="grid grid-cols-2 gap-3">
+                      <div>
+                        <span className="text-[11px] font-mono text-slate-500 uppercase font-bold block">Status</span>
+                        <span className="text-xs font-bold text-red-600 font-mono">{project.status}</span>
+                      </div>
+                      {project.year && (
+                        <div>
+                          <span className="text-[11px] font-mono text-slate-500 uppercase font-bold block">Year</span>
+                          <span className="text-xs font-bold text-slate-900 font-mono">{project.year}</span>
+                        </div>
+                      )}
                     </div>
 
                     <div>
